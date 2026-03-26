@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercícios de Seleção - JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Prática de Estrutura Condicional (Switch)</h1>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>1. Estilo de Filme</h2>
+        <p>
+          Escolha: 1-Ação, 2-Comédia, 3-Drama, 4-Terror, 5-Ficção, 6-Romance
+        </p>
+        <button onclick="selecionarFilme()">Escolher Filme</button>
+        <div id="resFilme" class="resultado">Aguardando seleção...</div>
+      </section>
+
+      <section class="card">
+        <h2>2. Gênero Musical</h2>
+        <p>
+          Escolha: 1-Rock, 2-Pop, 3-Hip Hop, 4-Eletrônica, 5-Jazz, 6-Clássica
+        </p>
+        <button onclick="selecionarMusica()">Escolher Música</button>
+        <div id="resMusica" class="resultado">Aguardando seleção...</div>
+      </section>
+
+      <section class="card">
+        <h2>3. Tema: Destinos de Viagem</h2>
+        <p>Escolha: 1-Praia, 2-Montanha, 3-História, 4-Deserto</p>
+        <button onclick="selecionarTema()">Escolher Destino</button>
+        <div id="resTema" class="resultado">Aguardando seleção...</div>
+      </section>
+    </main>
+
+    <script src="js.js"></script>
+  </body>
+</html>
